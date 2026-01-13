@@ -25,14 +25,14 @@ export default function ImageCard({ listOfArtworks }: ImageCardProps) {
     <div className=" text-custom-paynes-gray font-sans py-16 min-h-screen">
 
       {/* Gallery Grid Section */}
-      <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-5 gap-4 md:gap-4 items-end">
+      <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-5 gap-10 md:gap-15 items-end">
         {listOfArtworks.map((painting, index) => (
           <div key={index} onClick={() => openPreviewModal(painting)}>
             {/* The painting image container with background and shadow */}
             <div
               className="group relative cursor-pointer overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 ease-in-out bg-white"
             >
-              <div className="relative w-full h-[270px] md:h-[250px] lg:h-[400px]">
+              <div className="relative w-full h-[270px] md:h-[250px] lg:h-[350px]">
                 <Image
                   src={painting.images[0]}
                   alt={painting.title}

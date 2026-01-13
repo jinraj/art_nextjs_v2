@@ -10,7 +10,7 @@ export default function PageTitle() {
   return (
     // Main container for the hero section, centered vertically and horizontally
     <div className="flex flex-col items-center justify-center h-[75vh] text-center p-5 ">
-      <h1 className="text-4xl sm:text-6xl md:text-7xl font-black text-custom-airforce-blue mb-15 homepage-title">
+      <h1 className="text-4xl sm:text-6xl md:text-7xl font-black text-custom-airforce-blue mb-15">
         It's Meaningful
       </h1>
       <p className="text-lg sm:text-xl md:text-2xl text-custom-paynes-gray max-w-3xl font-light transition-opacity duration-300">
